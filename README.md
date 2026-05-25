@@ -42,20 +42,59 @@ The framework follows a layered architecture with clear separation of concerns.
 testmu-sdet2-sweta/
 │
 ├── src/
-│   ├── pages/
-│   ├── api/
-│   ├── utils/
-│   └── config/
+│   └── pages/
+│       ├── BasePage.ts
+│       ├── LoginPage.ts
+│       └── DashboardPage.ts
+│
+├── api/
+│   ├── AuthAPI.ts
+│   └── UsersAPI.ts
+│
+├── utils/
+│   ├── Logger.ts
+│   ├── WaitHelper.ts
+│   ├── RetryHelper.ts
+│   └── AssertionHelper.ts
+│
 │
 ├── tests/
 │   ├── ui/
+│   │   ├── login.spec.ts
+│   │   ├── dashboard.spec.ts
+│   │   └── validation.spec.ts
+│   │
 │   ├── api/
+│   │   ├── auth.spec.ts
+│   │   ├── users.spec.ts
+│   │   └── negative.spec.ts
+│   │
 │   └── integration/
+│       └── user-flow.spec.ts
 │
 ├── fixtures/
-├── playwright-report/
+│   ├── users.json
+│   └── invalidUsers.json
+│
+├── reports/
+│   ├── allure-report/
+│   └── playwright-report/
+│
 ├── allure-results/
-└── .github/workflows/
+├── test-results/
+│
+├── .github/
+│   └── workflows/
+│       └── playwright.yml
+│
+├── playwright.config.ts
+├── playwright.api.config.ts
+├── package.json
+├── tsconfig.json
+├── .env
+├── README.md
+├── test-strategy.md
+└── ai-usage-log.md
 ```
 
 ---
